@@ -2,59 +2,408 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kanu Priya | Food Technology</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Kanu Priya | Food Technology Portfolio</title>
+
 <style>
-body{font-family:Arial,sans-serif;margin:0;background:#f5f3ec;color:#223;line-height:1.6}
-header{background:#1c4d43;color:#fff;text-align:center;padding:44px 16px}
-header p{color:#e5b04a}
-section{max-width:720px;margin:16px auto;background:#fff;padding:20px;border-radius:12px}
-h2{color:#1c4d43;background:#f1ead5;padding:6px 10px;margin-top:0}
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7f3;
+    color: #263b32;
+    line-height: 1.7;
+}
+
+header {
+    background: linear-gradient(135deg, #103c32, #28745b);
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+    border-bottom: 5px solid #d8b56d;
+}
+
+header h1 {
+    font-size: 42px;
+    margin-bottom: 12px;
+}
+
+header p {
+    color: #f3d99c;
+    font-size: 18px;
+}
+
+nav {
+    background: white;
+    padding: 18px;
+    text-align: center;
+    box-shadow: 0 2px 8px #ddd;
+}
+
+nav a {
+    color: #175440;
+    text-decoration: none;
+    margin: 8px 12px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+nav a:hover {
+    color: #c29443;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 35px auto;
+    padding: 0 18px;
+}
+
+section {
+    background: white;
+    padding: 28px;
+    margin-bottom: 22px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+}
+
+h2 {
+    color: #175440;
+    border-left: 5px solid #d8b56d;
+    padding-left: 12px;
+    margin-bottom: 20px;
+}
+
+h3 {
+    color: #21634c;
+    margin-bottom: 8px;
+}
+
+p {
+    margin-bottom: 12px;
+}
+
+ul {
+    padding-left: 22px;
+}
+
+li {
+    margin-bottom: 9px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.card {
+    background: #f5f9f5;
+    border: 1px solid #e1eae2;
+    padding: 18px;
+    border-radius: 10px;
+}
+
+.tag {
+    display: inline-block;
+    background: #e5f0e8;
+    color: #175440;
+    padding: 6px 12px;
+    margin: 5px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+footer {
+    background: #103c32;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+.button {
+    display: inline-block;
+    background: #175440;
+    color: white;
+    padding: 11px 20px;
+    border-radius: 7px;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+@media(max-width: 650px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 32px;
+    }
+}
 </style>
 </head>
+
 <body>
-<header><h1>Kanu Priya</h1><p>B.Sc. (Hons) Food Technology | Food Safety and R&amp;D Aspirant</p></header>
 
-<section><h2>About Me</h2>
-<p>First-year Food Technology student who aspires to become a Food Safety Executive and to work in the R&amp;D department at Nestlé. I am planning my certificates and skills early so that I join a leading food company with real practical knowledge.</p></section>
+<header>
+    <h1>Kanu Priya</h1>
+    <p>B.Sc. (Hons) Food Technology</p>
+    <p>Food Safety | Quality Assurance | Research & Development</p>
+    <br>
+    <p>Exploring innovation and sustainability in food technology.</p>
+</header>
 
-<section><h2>Education</h2>
-<p><b>B.Sc. (Hons) Food Technology</b>, Lovely Professional University<br>1st year (pursuing), expected graduation 2030</p>
-<p><b>Class XII</b>, PSEB: 90%<br><b>Class X</b>, PSEB: 95%</p></section>
+<nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#certificates">Certificates</a>
+    <a href="#achievements">Achievements</a>
+    <a href="#goals">Goals</a>
+    <a href="#contact">Contact</a>
+</nav>
 
-<section><h2>Skills</h2>
-<ul>
-<li><b>MS Excel:</b> formulas, charts and pivot tables</li>
-<li><b>AI tools:</b> AI certified; research, summaries and ideas</li>
-<li><b>Tally Professional:</b> accounting and record-keeping</li>
-<li><b>Word, PowerPoint, Canva, Google Workspace</b></li>
-<li><b>Food analysis and lab testing:</b> basic testing of food samples</li>
-<li><b>Food safety and preservation:</b> adulteration, shelf life, edible coatings, milk processing, smart packaging</li>
-<li><b>Soft skills:</b> communication, public speaking, leadership, teamwork, time management, risk management, working under pressure</li>
-</ul></section>
+<div class="container">
 
-<section><h2>Projects and Presentations</h2>
-<ul>
-<li><b>Aloe Vera Edible Coating:</b> coating for tomato, apple and guava; presented and defended in viva</li>
-<li><b>Adulteration of Pulses and Ghee:</b> presentation comparing cases with standards</li>
-<li><b>Milk Processing and Preservation:</b> group assignment on safety and shelf life</li>
-<li><b>Smart Food Packaging:</b> academic task submitted</li>
-</ul></section>
+<section id="about">
+    <h2>About Me</h2>
 
-<section><h2>Certifications</h2>
-<p><b>Completed:</b> CCA; Artificial Intelligence (AI)</p>
-<p><b>Planned:</b> FOSTAC Basic (FSSAI), Term 3; HACCP (SGS e-learning and TUV Nord), Term 4</p></section>
+    <p>
+    I am a first-year B.Sc. (Hons) Food Technology student
+    at Lovely Professional University. I am passionate about
+    understanding food safety, food quality, preservation and
+    product development.
+    </p>
 
-<section><h2>Learning Next</h2>
-<p>Food microbiology, sensory evaluation, product development, HACCP / ISO 22000 auditing, Python for data analysis</p></section>
+    <p>
+    My career interests include Food Safety, Quality Assurance
+    and Research & Development. I aim to develop strong
+    technical knowledge and practical experience through
+    academic projects, certifications and internship opportunities.
+    </p>
+</section>
 
-<section><h2>NCC and Sports</h2>
-<p><b>NCC Army Wing:</b> 1st-year cadet, aiming for the B Certificate by final year<br><b>Basketball and badminton:</b> played up to inter-school level</p></section>
+<section id="education">
+    <h2>Education</h2>
 
-<section><h2>Goal by Graduation</h2>
-<p>Food Technology degree + HACCP and FOSTAC + Advanced Excel, AI and Tally + R&amp;D projects + NCC B Certificate, to become a Food Safety Executive in the R&amp;D department at Nestlé.</p></section>
+    <h3>B.Sc. (Hons) Food Technology</h3>
+    <p>Lovely Professional University</p>
+    <p>First Year | Currently Pursuing</p>
 
-<section><h2>Contact</h2>
-<p>Email: <a href="mailto:imkanupriya1303@gmail.com">imkanupriya1303@gmail.com</a><br>Languages: English, Hindi, Punjabi</p></section>
+    <br>
+
+    <h3>Class XII</h3>
+    <p>Punjab School Education Board (PSEB) — 90%</p>
+
+    <br>
+
+    <h3>Class X</h3>
+    <p>Punjab School Education Board (PSEB) — 95%</p>
+</section>
+
+<section id="skills">
+    <h2>Skills & Knowledge</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>Technical Skills</h3>
+            <ul>
+                <li>MS Excel</li>
+                <li>MS Word</li>
+                <li>PowerPoint</li>
+                <li>Canva</li>
+                <li>Google Workspace</li>
+                <li>Tally Professional</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Food Technology</h3>
+            <ul>
+                <li>Food adulteration</li>
+                <li>Food preservation</li>
+                <li>Shelf-life concepts</li>
+                <li>Edible coatings</li>
+                <li>Milk processing</li>
+                <li>Smart packaging</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Digital Skills</h3>
+            <ul>
+                <li>AI tools</li>
+                <li>Research and summaries</li>
+                <li>Presentation designing</li>
+                <li>Data organization</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Soft Skills</h3>
+            <ul>
+                <li>Communication</li>
+                <li>Leadership</li>
+                <li>Teamwork</li>
+                <li>Public speaking</li>
+                <li>Time management</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Academic Projects & Presentations</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>1. Aloe Vera Edible Coating</h3>
+            <p>
+            Academic project exploring edible coatings
+            for tomato, apple and guava.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>2. Pollinators in Peril</h3>
+            <p>
+            Presentation and report explaining how
+            pollinator decline affects food production
+            and nutritional diversity.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>3. Food Adulteration</h3>
+            <p>
+            Academic presentation on adulteration
+            in pulses and ghee.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>4. Milk Processing</h3>
+            <p>
+            Group assignment covering milk processing,
+            preservation and food safety.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>5. Smart Food Packaging</h3>
+            <p>
+            Academic assignment exploring smart
+            packaging technologies and food quality.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="certificates">
+    <h2>Certifications & Learning</h2>
+
+    <h3>Completed Certifications</h3>
+    <ul>
+        <li>CCA Certification</li>
+        <li>Artificial Intelligence Certification</li>
+    </ul>
+
+    <br>
+
+    <h3>Future Learning Goals</h3>
+    <ul>
+        <li>FOSTAC Basic (FSSAI)</li>
+        <li>HACCP</li>
+        <li>Food Safety and Quality Management</li>
+    </ul>
+
+    <p>
+    I continuously aim to improve my knowledge
+    through additional learning opportunities.
+    </p>
+</section>
+
+<section id="achievements">
+    <h2>Achievements & Extracurricular Activities</h2>
+
+    <ul>
+        <li>
+        Participated in inter-school basketball
+        competitions and received medals and trophies.
+        </li>
+
+        <li>
+        Participated in debate and quiz activities.
+        </li>
+
+        <li>
+        Developing leadership, teamwork and
+        communication skills through extracurricular activities.
+        </li>
+    </ul>
+</section>
+
+<section id="goals">
+    <h2>Career Interests & Learning Goals</h2>
+
+    <p>
+    My goal is to build a career in the food industry,
+    particularly in Food Safety, Quality Assurance
+    and Research & Development.
+    </p>
+
+    <p>
+    I aim to gain practical exposure, strengthen my
+    laboratory knowledge and understand food quality
+    management systems.
+    </p>
+
+    <div>
+        <span class="tag">Food Safety</span>
+        <span class="tag">Quality Assurance</span>
+        <span class="tag">Research & Development</span>
+        <span class="tag">Food Processing</span>
+        <span class="tag">Product Development</span>
+        <span class="tag">Sustainable Packaging</span>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+
+    <p>
+    I am open to academic collaborations,
+    learning opportunities and suitable
+    beginner-level internships in Food Technology.
+    </p>
+
+    <p><strong>Email:</strong> Add your professional email here</p>
+
+    <p><strong>GitHub:</strong>
+    <a href="https://github.com/imkanupriya1303-dotcom">
+    Visit my GitHub profile
+    </a>
+    </p>
+
+    <p><strong>LinkedIn:</strong> Add your LinkedIn profile link here</p>
+
+</section>
+
+</div>
+
+<footer>
+    <p>© 2026 Kanu Priya | Food Technology Portfolio</p>
+    <p>Learning Today, Innovating Tomorrow.</p>
+</footer>
+
 </body>
 </html>
